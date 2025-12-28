@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Outfit;
+    src: url('/public/Outfit.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --color-primary: #61ECBC;
+    --color-black: #182339;
+    --font-outfit: 'Outfit', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-image: url('/public/bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    font-size: 2rem;
+}
+
+.container {
+    @apply w-[95%] max-w-320 mx-auto;
+}
